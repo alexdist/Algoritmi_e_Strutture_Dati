@@ -1,0 +1,5 @@
+<10, pippo>
+<23, pluto>
+<36, paperino>
+<15, topolino>
+<28, minnie>
