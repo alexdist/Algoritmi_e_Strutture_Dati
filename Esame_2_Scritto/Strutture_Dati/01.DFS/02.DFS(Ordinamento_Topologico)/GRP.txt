@@ -1,0 +1,14 @@
+9 12
+Z A 1
+Z M 1
+M C 1
+A C 1
+A F 1
+C F 1
+B D 1
+D F 1
+B C 1
+F K 1
+K X 1
+M X 1
+
