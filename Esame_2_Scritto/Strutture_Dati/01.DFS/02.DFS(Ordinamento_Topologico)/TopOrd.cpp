@@ -83,7 +83,7 @@ public:
 		E.push_back(new Edge<T>(u,v,w));
 		Adj[u->id].push_back({v,w});
 		
-		if(!directed)
+		if(!directed && u != v)
 		{
 			Adj[v->id].push_back({u,w});
 		}
